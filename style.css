@@ -1,0 +1,238 @@
+/* ==========================================
+   1. FONT, CONFIG & BASE STYLE
+   ========================================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   2. NAVBAR MODEREN & PREMIUM
+   ========================================== */
+.navbar {
+  background-color: rgba(25, 135, 84, 0.95) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 0 0 20px 20px;
+  padding: 15px 0;
+  transition: all 0.3s ease;
+  z-index: 1050;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-left: 15px;
+  color: rgba(255, 255, 255, 0.85) !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+/* ==========================================
+   3. HERO BANNER FULL SCREEN (100VH)
+   ========================================== */
+.hero-banner {
+  height: 100vh; 
+  background: url('https://images.unsplash.com/photo-1498837167922-ddd27525d352') center/cover no-repeat;
+  position: relative;
+  border-radius: 0 0 30px 30px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  margin-top: -85px; 
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding-top: 85px; 
+}
+
+.hero-overlay h1 {
+  font-size: 3.5rem; 
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-overlay p.lead {
+  font-size: 1.35rem; 
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-overlay .btn-warning {
+  padding: 12px 35px;
+  font-size: 1.15rem;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero-overlay .btn-warning:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+}
+
+/* ==========================================
+   4. SEARCH FIELD UTILITY
+   ========================================== */
+.search-box {
+  background: white;
+  padding: 15px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+#search {
+  border-radius: 10px 0 0 10px;
+  padding: 14px;
+  border: 1px solid #e0e0e0;
+  font-size: 1rem;
+}
+
+#search:focus {
+  border-color: #198754;
+  box-shadow: none;
+}
+
+.search-box .btn-primary {
+  background-color: #198754;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  font-weight: 600;
+}
+
+.search-box .btn-primary:hover {
+  background-color: #146c43;
+}
+
+/* ==========================================
+   5. CARD LAYOUT & UTILITY (RESEP UTAMA)
+   ========================================== */
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.img-container {
+  overflow: hidden;
+  height: 220px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.06);
+}
+
+/* ==========================================
+   6. INTERAKTIF COMPONENT (KATEGORI & NEGARA)
+   ========================================== */
+.clickable-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent !important;
+}
+
+.clickable-card:hover {
+  background-color: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(25, 135, 84, 0.1) !important;
+  border: 1px solid rgba(25, 135, 84, 0.15) !important;
+}
+
+.custom-mini-card {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.custom-mini-card img {
+  height: 120px !important;
+}
+
+.bg-orange-light {
+  background-color: rgba(255, 193, 7, 0.1);
+}
+
+.btn-outline-success {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* ==========================================
+   7. ABOUT, KONTAK & DETAIL STYLING
+   ========================================== */
+#tentang p.lead {
+  color: rgba(255, 255, 255, 0.85) !important;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.kontak-info ul li {
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.map-box {
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.style-instruction-text {
+  line-height: 1.9;
+  color: #444 !important;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+/* ==========================================
+   8. RESPONSIVE BREAKPOINTS (HP & TABLET)
+   ========================================== */
+@media (max-width: 768px) {
+  .hero-banner {
+    height: 75vh; 
+    margin-top: 0;
+  }
+  .hero-overlay {
+    padding-top: 0;
+  }
+  .hero-overlay h1 {
+    font-size: 2.2rem;
+  }
+  .hero-overlay p.lead {
+    font-size: 1.1rem;
+  }
+  .img-container {
+    height: 180px;
+  }
+}
