@@ -236,3 +236,26 @@ html {
     height: 180px;
   }
 }
+
+footer {
+  background-color: #198754 !important; /* warna hijau sama kayak navbar */
+}
+
+/* semua teks jadi putih */
+footer,
+footer p,
+footer a,
+footer h5,
+footer span {
+  color: #ffffff !important;
+}
+
+/* link hover biar lebih hidup */
+footer a:hover {
+  color: #d1f7e0 !important;
+}
+
+/* garis pembatas biar tetap keliatan */
+footer hr {
+  border-color: rgba(255,255,255,0.2) !important;
+}
